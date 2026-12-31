@@ -1,0 +1,12 @@
+# Never commit state, variables, project bindings or secrets
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.firebaserc
+.firebase/
+*.json.key
+*.pem
+.env
+__pycache__/
+*.pyc

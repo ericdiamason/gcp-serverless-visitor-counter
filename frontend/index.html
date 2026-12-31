@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GCP Serverless Portfolio | Visitor Counter</title>
+  <meta name="description" content="A serverless visitor counter on Google Cloud: Firebase Hosting, Cloud Run, Firestore and a least-privilege service account." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Google Cloud serverless demo</p>
+    <h1>Visitor counter</h1>
+    <p class="count" id="count" aria-live="polite">&hellip;</p>
+    <p class="status" id="status"></p>
+    <p class="note">Each page load calls a Cloud Run API that increments one Firestore document. The API runs under a dedicated service account with data access only.</p>
+    <p class="links"><a href="https://ericdiamason.tech/#cloud-run-visitor-counter">Read the case study</a></p>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
