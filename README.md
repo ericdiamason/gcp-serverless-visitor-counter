@@ -5,6 +5,8 @@ A static page on Firebase Hosting calls a Python API on Cloud Run, which increme
 
 ![Architecture](docs/architecture.svg)
 
+Live demo: https://counter.ericdiamason.tech/
+
 ## What is in the repository
 
 | Path | What it is |
@@ -66,9 +68,11 @@ gcloud run deploy visitor-counter-service --source app --region "$REGION" \
 
 If the source build fails on permissions, read the build log and grant the named role to the named identity (see the table above).
 
-Then publish the frontend (needs the Firebase CLI and a Firebase project linked to the same Google Cloud project):
+Then publish the frontend (needs the Firebase CLI and a Firebase project linked to the same Google Cloud project).
+The default Hosting site is named after the project ID, and that name appears in public DNS records. Create a site with a neutral name instead and set it as `site` in `firebase.json`:
 
 ```bash
+firebase hosting:sites:create <neutral-site-name>
 firebase use "$PROJECT_ID"
 firebase deploy --only hosting
 ```
